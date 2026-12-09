@@ -1,0 +1,7 @@
+PySide6>=6.7
+ollama>=0.4.0
+requests>=2.31.0
+numpy>=1.26,<3
+faiss-cpu>=1.8.0
+langchain-text-splitters>=0.2.0
+pypdf>=5.0.0
